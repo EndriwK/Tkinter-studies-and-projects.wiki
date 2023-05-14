@@ -20,3 +20,7 @@ SimpleTextEditor.py:
 This is a personal project that uses the Text() in ttk as a simple code editor that saves
 .txt files on your computer
 
+ConfigMethod.py:
+This is a part of the tkinter tutorial that uses the .config() method or similar stuff,
+it also teaches the .get() method
+
