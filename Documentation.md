@@ -24,3 +24,6 @@ ConfigMethod.py:
 This is a part of the tkinter tutorial that uses the .config() method or similar stuff,
 it also teaches the .get() method
 
+ButtonStudies.py:
+This file makes different button objects and kind of explains how they work.
+
